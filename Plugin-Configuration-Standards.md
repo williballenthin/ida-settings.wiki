@@ -26,3 +26,5 @@ To solve this, we need to create standards for plugin configuration, as well as 
 
 # C&C Welcome
 If you feel this is relevant to you, please comment so that we can improve on those ideas before going ahead an implementing them.
+
+many original comments found [here](https://gist.github.com/tmr232/d1f4d31e174d2cbcca19)
